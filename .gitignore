@@ -3,3 +3,24 @@
 transcript.txt
 /whisper.cpp
 .DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor / tool local config
+.claude/
+.cursor/
+.vscode/
+.idea/
+
+# Runtime artifacts
+runs/
+*.tmp.*
+*.log
